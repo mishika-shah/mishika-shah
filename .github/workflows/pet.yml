@@ -19,4 +19,5 @@ jobs:
           timezone-offset-minutes: "330"
           display-name: "Mishika"
           accent-color: "#818CF8"
+          contact-line: "mishika.shah2006@gmail.com"
           watched-repos: "FinDocAI,WP-PROJECT,Forest-hacks,gdsc-task-"
