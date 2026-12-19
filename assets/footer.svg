@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#312E81" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="footWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0.45" />
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect width="1200" height="100" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="100" fill="url(#footGrad)" />
+    <path fill="url(#footWave)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,44 C220,16 440,72 660,40 C880,12 1040,66 1200,38 L1200,100 L0,100 Z;
+                M0,36 C240,68 460,14 680,46 C900,74 1060,20 1200,44 L1200,100 L0,100 Z;
+                M0,44 C220,16 440,72 660,40 C880,12 1040,66 1200,38 L1200,100 L0,100 Z" />
+    </path>
+  </g>
+</svg>
