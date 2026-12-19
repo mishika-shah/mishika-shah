@@ -2,41 +2,45 @@
   <img src="https://raw.githubusercontent.com/mishika-shah/mishika-shah/main/assets/header.svg" width="100%" alt="Mishika Shah Header" />
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=680&lines=Building+FinDocAI+%E2%80%94+Explainable+Financial+NLP;Full-Stack+Web+(Flask%2C+Node.js%2C+Express%2C+MongoDB);Cross-Platform+Flutter+%26+Applied+ML+Projects" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=700&lines=2x+Software+Engineering+Intern+(Viscosity+India+%26+Movison);Springer+(FICTA+2025)+%26+IEEE+(IICCCS+2026)+Co-Author;Building+ML-driven+FinTech+%26+Full-Stack+Web+Apps" alt="Typing SVG" />
   </p>
 </div>
 
-I'm a Computer Science student building practical software across **AI/NLP**, **full-stack web development**, and **cross-platform mobile apps**. I focus on turning messy real-world problems—like financial document analysis and evidence-backed Q&A—into clean, explainable tools.
+I'm a Computer Engineering undergraduate at **MPSTME (NMIMS), Mumbai** (`2028` · **CGPA 3.73/4.00**) and a 2× Software Engineering Intern (**Viscosity India**, **Movison**). I build ML-driven FinTech tools, REST APIs, and full-stack web apps using Python, React, SQL, and Flask/Node.js.
 
-Currently strengthening my skills in **applied ML/NLP**, **backend APIs**, and **open-source engineering**.
+Co-author of peer-reviewed research papers at **Springer FICTA 2025** and **IEEE IICCCS 2026** (accepted), and **Managing Director** of **FinDrome** (Finance Cell of NMIMS, 150–180 members).
 
-<!-- Uncomment and fill in your personal links when ready:
-🌐 **Portfolio:** [your-portfolio.com](https://your-portfolio.com) · 💼 **LinkedIn:** [linkedin.com/in/your-handle](https://www.linkedin.com/in/your-handle/) · ✉️ **Email:** [you@example.com](mailto:you@example.com)
--->
+💼 **LinkedIn:** [mishika-shah](https://www.linkedin.com/in/mishika-shah-114b27256) · ✉️ **Email:** [mishika.shah2006@gmail.com](mailto:mishika.shah2006@gmail.com) · 🐙 **GitHub:** [@mishika-shah](https://github.com/mishika-shah)
 
 ## Selected projects
 
-- **FinDocAI** — Financial document analysis platform with sentiment scoring, risk-flag detection, cross-report comparison, PDF/CSV exports, and evidence-backed Q&A comparing lexicon, TF-IDF + LR, hybrid, FinBERT, and zero-shot LLM pipelines. Built with `Python`, `Flask`, `scikit-learn`, `pdfplumber`, `SQLite`, and `JavaScript`. ([Repo](https://github.com/mishika-shah/FinDocAI) · [Screenshots](https://github.com/mishika-shah/FinDocAI#screenshots))
+- **FinDocAI** — Evidence-first financial document analysis platform with sentence/topic sentiment, risk-flag detection, cross-report comparison, PDF/CSV exports, and source-grounded Q&A. Benchmarked lexicon, TF-IDF + LR, hybrid, and FinBERT (**0.86 macro F1** on Financial PhraseBank; **0.59** on unseen FiQA headlines). Built with `Python`, `Flask`, `scikit-learn`, `FinBERT`, `Hugging Face`, and `HTML/CSS/JS`. ([Repo](https://github.com/mishika-shah/FinDocAI) · [Screenshots](https://github.com/mishika-shah/FinDocAI#screenshots))
+- **Financial Market Data & ML Trading System** — Quantitative analysis & Buy/Hold/Sell signal pipeline over historical and live Nifty 500 data using technical and cross-sectional features (`RSI`, volume, rolling volatility, returns). Walk-forward slippage-adjusted XGBoost backtesting achieved **12% out-of-sample return** and **64% directional accuracy** over baseline. Built with `Python`, `XGBoost`, and `yfinance`.
 - **AutoSphere (WP-PROJECT)** — Full-stack luxury car showroom web app with brand catalogs (BMW, Lexus, Maserati, Mercedes, Skoda, Volkswagen), side-by-side comparison, EMI calculator, test-drive booking, and JWT authentication using `HTML/CSS/JS`, `Node.js`, `Express`, `MongoDB`, and `bcryptjs`. ([Repo](https://github.com/mishika-shah/WP-PROJECT))
-- **Forest-hacks** — Cross-platform mobile hackathon prototype featuring user sign-up flows, media permissions, and video upload/playback backed by `Flutter`, `Dart`, and `Firebase Storage`. ([Repo](https://github.com/mishika-shah/Forest-hacks))
+- **Forest-hacks** — Cross-platform mobile hackathon prototype with user sign-up flows, media permissions, and video upload/playback backed by `Flutter`, `Dart`, and `Firebase Storage`. ([Repo](https://github.com/mishika-shah/Forest-hacks))
 - **gdsc-task-** — Lightweight REST API backend implementing `GET` and `POST` endpoints over an in-memory database using `Node.js`, `Express`, and `SQLite`. ([Repo](https://github.com/mishika-shah/gdsc-task-))
+
+## Research & leadership
+
+- **Springer FICTA 2025** — Co-authored *"AI-Driven Dynamic Education Pedagogy"* proposing an AI-driven framework for recommending tools across stages of learning.
+- **IEEE IICCCS 2026 (Accepted)** — Built **Findly**, a campus lost-and-found app, and co-authored *"A Rule-Based Lost and Found Management System Using Structured Similarity Matching"*.
+- **FinDrome (Finance Cell of NMIMS)** — Managing Director leading **150–180 members** across tech, finance, marketing, events & logistics; previously Technical Head leading a 6-member dev team & events for 200+ attendees. **Winner, Finance Research Competition.**
 
 ## What I work with
 
-- **Languages:** Python, JavaScript, Dart, Kotlin, SQL, HTML, CSS
-- **AI & NLP:** scikit-learn, NumPy, Matplotlib, FinBERT, TF-IDF, BM25, TextRank, pdfplumber, ReportLab
-- **Web & Backend:** Flask, Node.js, Express, REST APIs, JWT, bcryptjs, MongoDB (Mongoose), SQLite
-- **Mobile & Tools:** Flutter, Firebase Storage, Git, GitHub, VS Code
+- **Languages:** Python, C++, C, Java, JavaScript, SQL, Dart, Kotlin
+- **Frameworks & Web:** Flask, FastAPI, React.js, Node.js, Express, REST APIs, SQLAlchemy, Flutter
+- **ML & NLP:** Pandas, NumPy, scikit-learn, XGBoost, FinBERT, Hugging Face Transformers, yfinance, BeautifulSoup
+- **Data, Cloud & DevOps:** MySQL, SQLite, MongoDB, Firebase, Supabase, Git, GitHub Actions, Postman
 
 ## Find me online
 
 <p>
   <a href="https://github.com/mishika-shah" target="_blank"><img src="https://img.shields.io/badge/GitHub-mishika--shah-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <!-- Uncomment and fill in your links when ready:
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Mishika%20Shah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mishika-shah-114b27256" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Mishika%20Shah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mishika.shah2006@gmail.com"><img src="https://img.shields.io/badge/Email-mishika.shah2006%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <!-- Uncomment once you share your LeetCode username:
   <a href="https://leetcode.com/u/YOUR-LEETCODE/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://YOUR-PORTFOLIO" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   -->
   <img src="https://komarev.com/ghpvc/?username=mishika-shah&label=Profile%20Views&color=6366F1&style=for-the-badge" alt="Profile Views" />
 </p>
