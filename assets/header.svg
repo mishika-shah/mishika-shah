@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Mishika Shah - CS Student | AI/NLP &amp; Full-Stack Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120">
+        <animate attributeName="stop-color" values="#0B1120;#0F172A;#111827;#0B1120" dur="10s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="52%" stop-color="#1E1B4B">
+        <animate attributeName="stop-color" values="#1E1B4B;#312E81;#1E3A5F;#1E1B4B" dur="10s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#4F46E5">
+        <animate attributeName="stop-color" values="#4F46E5;#6366F1;#0284C7;#4F46E5" dur="10s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.25" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#312E81" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.40" />
+    </linearGradient>
+
+    <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="roundClip">
+      <rect width="1200" height="220" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+    <rect width="1200" height="220" fill="url(#bgGrad)" />
+    <rect width="1200" height="220" fill="url(#glow)" />
+
+    <!-- Subtle ambient particles -->
+    <circle cx="130" cy="48" r="2.2" fill="#E0E7FF" opacity="0.45">
+      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="265" cy="96" r="1.6" fill="#38BDF8" opacity="0.4">
+      <animate attributeName="opacity" values="0.15;0.65;0.15" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="960" cy="54" r="2.4" fill="#A5B4FC" opacity="0.45">
+      <animate attributeName="opacity" values="0.25;0.8;0.25" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1080" cy="108" r="1.8" fill="#7DD3FC" opacity="0.35">
+      <animate attributeName="opacity" values="0.15;0.6;0.15" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Animated back wave -->
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,152 C220,118 420,188 640,154 C860,120 1040,180 1200,148 L1200,220 L0,220 Z;
+                M0,162 C240,188 440,122 660,156 C880,188 1060,124 1200,158 L1200,220 L0,220 Z;
+                M0,152 C220,118 420,188 640,154 C860,120 1040,180 1200,148 L1200,220 L0,220 Z" />
+    </path>
+
+    <!-- Animated front wave -->
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M0,174 C190,148 390,202 600,172 C810,142 1010,196 1200,168 L1200,220 L0,220 Z;
+                M0,168 C210,198 410,146 620,176 C830,204 1030,150 1200,174 L1200,220 L0,220 Z;
+                M0,174 C190,148 390,202 600,172 C810,142 1010,196 1200,168 L1200,220 L0,220 Z" />
+    </path>
+
+    <!-- Title & Subtitle -->
+    <text x="600" y="96" text-anchor="middle" fill="#FFFFFF"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif"
+      font-size="52" font-weight="700" letter-spacing="1">Mishika Shah</text>
+
+    <text x="600" y="136" text-anchor="middle" fill="#C7D2FE"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif"
+      font-size="19" font-weight="500" letter-spacing="0.6">CS Student  &#183;  AI / NLP &amp; Full-Stack Developer</text>
+  </g>
+</svg>
