@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6366F1&height=180&section=header&text=Mishika%20Shah&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20%7C%20AI%2FNLP%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=16" width="100%" alt="Mishika Shah Header" />
+  <img src="https://raw.githubusercontent.com/mishika-shah/mishika-shah/main/assets/header.svg" width="100%" alt="Mishika Shah Header" />
 
   <p>
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=680&lines=Building+FinDocAI+%E2%80%94+Explainable+Financial+NLP;Full-Stack+Web+(Flask%2C+Node.js%2C+Express%2C+MongoDB);Cross-Platform+Flutter+%26+Applied+ML+Projects" alt="Typing SVG" />
@@ -90,4 +90,4 @@ Currently strengthening my skills in **applied ML/NLP**, **backend APIs**, and *
   </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:312E81,100:0F172A&height=100&section=footer" width="100%" alt="Footer" />
+<img src="https://raw.githubusercontent.com/mishika-shah/mishika-shah/main/assets/footer.svg" width="100%" alt="Footer" />
