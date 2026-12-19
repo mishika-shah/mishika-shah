@@ -1,0 +1,22 @@
+name: My YourTomo cat
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: knowprasad/YourTomo@v1.3.0
+        with:
+          username: mishika-shah
+          timezone-offset-minutes: "330"
+          display-name: "Mishika"
+          accent-color: "#818CF8"
+          watched-repos: "FinDocAI,WP-PROJECT,Forest-hacks,gdsc-task-"
